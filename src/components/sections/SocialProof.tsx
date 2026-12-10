@@ -7,7 +7,6 @@ import { useMotionAnimation } from "@/lib/hooks/useMotionAnimation"
 
 const clientLogos: { id: number; name: string; logo: string; bg?: string }[] = [
   { id: 1, name: "강남언니", logo: "/images/강남언니_logo.png" },
-  { id: 2, name: "블리비", logo: "/images/logo_블리비.jpeg", bg: "#F8D2DD" },
   { id: 3, name: "셀린클리닉", logo: "/images/cellinclinic_logo.png", bg: "#0000CC" },
   { id: 4, name: "여신티켓", logo: "/images/여신티켓_logo.png", bg: "linear-gradient(135deg, #FF5495 0%, #F11675 100%)" },
   { id: 5, name: "손유나", logo: "/images/sonyouna_logo.jpg", bg: "linear-gradient(180deg, #1A1C43 0%, #463898 100%)" },
